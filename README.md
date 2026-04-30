@@ -1,2 +1,2 @@
 # 1.Python
-Basics of Python
+Python for Macine Learning
